@@ -68,3 +68,12 @@ Narator wajib fasih berbahasa Indonesia untuk membaca terjemahan dan menjelaskan
 Urutan suara adalah pembuka singkat lalu teks Arab lalu terjemahan Indonesia lalu penjelasan makna lalu sumber kitab dan nomor dan perawi dan derajat di akhir.
 Volume narasi wajib di atas music background dan musik diturunkan saat narator bicara.
 QC wajib dengar ulang pelafalan Arab dan Indonesia dan cek kata terpotong dan musik tidak lebih keras dari narasi.
+
+## Kelengkapan wajib paket
+- Pakai katalog tema hadis 30 hari di katalog/katalog-tema-hadis-30-hari.md dan jangan mengarang nomor hadis dari katalog.
+- Cek sumber di sumber/daftar-sumber-hadis-siap-cek.md sebelum menulis konten final.
+- Ikuti contoh standar kualitas di contoh/cara-membuat-contoh-video.md.
+- Buat subtitle Arab Indonesia SRT dan VTT mengikuti subtitle/panduan-subtitle-arab-indonesia.md.
+- Isi arsip lisensi video dan musik di arsip/arsip-lisensi-video-musik.csv untuk setiap konten.
+- Ikuti jadwal upload dan seri konten di jadwal/jadwal-upload-dan-seri-konten.md.
+- Selesaikan pemeriksaan akhir manusia di qc/pemeriksaan-akhir-manusia.md sebelum tayang.
