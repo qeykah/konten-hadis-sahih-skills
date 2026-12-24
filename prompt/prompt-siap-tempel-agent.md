@@ -36,3 +36,10 @@ Penjelasan makna jangan menambah klaim di luar sumber dan pisahkan jelas teks ha
 Urutan suara adalah pembuka singkat lalu teks Arab lalu terjemahan Indonesia lalu penjelasan makna lalu sumber kitab dan nomor dan perawi dan derajat di akhir.
 Volume narasi wajib di atas music background dan musik diturunkan otomatis saat narator bicara.
 Dengar ulang hasil akhir untuk QC pelafalan Arab dan Indonesia dan pastikan tidak ada kata terpotong dan musik tidak lebih keras dari narasi.
+
+Pakai katalog tema hadis 30 hari untuk memilih tema dan jangan mengarang nomor hadis dari katalog.
+Cek hadis di daftar sumber siap cek Sunnah.com dan HadeethEnc dan utamakan Sahih Bukhari dan Sahih Muslim.
+Ikuti contoh standar kualitas video hadis sahih vertikal dan buat subtitle Arab Indonesia format SRT dan VTT yang sinkron dengan narasi.
+Isi arsip lisensi video dan musik untuk setiap konten termasuk video cadangan dan musik cadangan dan atribusi dan tanggal cek.
+Ikuti jadwal upload Shorts harian dan video panjang mingguan dan seri Hadis Pilihan Bukhari dan Muslim.
+Sebelum tayang selesaikan pemeriksaan akhir manusia untuk teks Arab dan terjemahan dan penjelasan makna dan lisensi dan audio dan visual.
