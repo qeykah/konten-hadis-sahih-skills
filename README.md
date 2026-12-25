@@ -37,3 +37,11 @@ Folder arsip berisi template arsip lisensi video dan musik untuk setiap konten.
 Folder jadwal berisi jadwal upload Shorts harian dan video panjang mingguan dan seri konten.
 Folder qc juga berisi pemeriksaan akhir manusia sebelum tayang.
 Contoh standar kualitas video hadis sahih vertikal dicatat di contoh/cara-membuat-contoh-video.md.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk latar sopan dan penekanan makna tanpa mengganggu teks hadis.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.

@@ -77,3 +77,13 @@ QC wajib dengar ulang pelafalan Arab dan Indonesia dan cek kata terpotong dan mu
 - Isi arsip lisensi video dan musik di arsip/arsip-lisensi-video-musik.csv untuk setiap konten.
 - Ikuti jadwal upload dan seri konten di jadwal/jadwal-upload-dan-seri-konten.md.
 - Selesaikan pemeriksaan akhir manusia di qc/pemeriksaan-akhir-manusia.md sebelum tayang.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah latar sopan dan penekanan makna tanpa mengganggu teks hadis.
+Urutan pilihan awalnya adalah anime.js lalu PixiJS dengan gerak sangat hemat.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Teks hadis sumber dan derajat wajib utuh dan terbaca. Jangan menganimasikan gambar Nabi atau sahabat dan jangan memakai efek yang mengurangi adab konten.
